@@ -35,7 +35,7 @@
 		"@storybook/addon-essentials": "^6.5.10",
 		"@storybook/addon-links": "^6.5.10",
 		"@storybook/addons": "^6.5.10",
-		"@storybook/react": "^6.5.10",
+		"@storybook/react": "^11.0.5",
 		"@storybook/theming": "^6.5.10",
 		"@types/react": "^18.0.17",
 		"@types/react-dom": "^18.0.6",
@@ -52,7 +52,7 @@
 		"react": "^18.2.0",
 		"react-dom": "^18.2.0",
 		"react-id-generator": "^3.0.2",
-		"react-scripts": "^4.0.3",
+		"react-scripts": "^5.0.1",
 		"typescript": "^4.7.4",
 		"use-breakpoint": "^3.0.3",
 		"vite-plugin-dts": "^1.4.1"
